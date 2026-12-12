@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details — Kitchen &amp; Home Essentials</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <img src="images/logo.jpg" alt="Kitchen & Home Essentials Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Kitchen &amp; Home</span>
+          <span class="brand-sub">ESSENTIALS</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Items</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Details Section -->
+  <main class="container main-section">
+    <a href="index.html" class="back-link">&larr; Back to All Items</a>
+
+    <div id="detailsContainer" class="details-wrapper"></div>
+
+    <!-- Related Items -->
+    <section class="related-section" id="relatedSection" style="display: none;">
+      <h2 class="section-heading">More in This Category</h2>
+      <div class="product-grid" id="relatedGrid"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Kitchen &amp; Home Essentials &mdash; Better Homes &bull; Happier Living</p>
+      <a href="#" id="footerWhatsApp" class="footer-wa-link">Chat with us on WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

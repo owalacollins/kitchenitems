@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kitchen &amp; Home Essentials — Catalog</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <img src="images/logo.jpg" alt="Kitchen & Home Essentials Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">Kitchen &amp; Home</span>
+          <span class="brand-sub">ESSENTIALS</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Items</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <img src="images/logo.jpg" alt="Kitchen & Home Essentials Badge" class="hero-badge" />
+      <h1>Better Homes &bull; Happier Living</h1>
+      <p>Quality cookware, dining sets, home goods, and airtight storage delivered to your door. Tap any item to view details or order directly via WhatsApp.</p>
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search pots, plates, jars, utensils..." />
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Filter Tabs -->
+  <main class="container main-section">
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-category="All">All Items</button>
+      <button class="filter-btn" data-category="Cookware">Cookware</button>
+      <button class="filter-btn" data-category="Dining">Dining</button>
+      <button class="filter-btn" data-category="Home Goods">Home Goods</button>
+      <button class="filter-btn" data-category="Storage">Storage</button>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="product-grid" id="productGrid"></div>
+    <p class="empty-msg" id="emptyMsg" style="display: none;">No matching kitchen items found.</p>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Kitchen &amp; Home Essentials &mdash; Better Homes &bull; Happier Living</p>
+      <a href="#" id="footerWhatsApp" class="footer-wa-link">Chat with us on WhatsApp</a>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
